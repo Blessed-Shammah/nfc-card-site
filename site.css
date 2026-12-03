@@ -109,8 +109,8 @@ img { display: block; max-width: 100%; }
 @supports (height: 100svh) {
   .scroll-scene { --scene-height: 100svh; }
 }
-.scene-background { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
-.scene-photo { position: relative; height: 100%; }
+.scene-background { position: absolute; inset: 0; z-index: -1; clip-path: inset(0); pointer-events: none; }
+.scene-photo { position: fixed; inset: 0 0 auto; height: 100vh; height: 100lvh; }
 .scene-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 66% 50%; }
 .scene-photo::after {
   content: "";
@@ -119,10 +119,7 @@ img { display: block; max-width: 100%; }
   background: linear-gradient(90deg, #082118f2 5%, #082118cb 39%, #08211814 81%),
     linear-gradient(0deg, #082118eb, #08211818 44%);
 }
-@media (prefers-reduced-motion: no-preference) {
-  .scene-photo { position: sticky; top: 0; height: var(--scene-height); }
-  .scene-content { min-height: calc(var(--scene-height) + clamp(10rem, 28vh, 17rem)); }
-}
+.scene-content { min-height: calc(var(--scene-height) + clamp(10rem, 28vh, 17rem)); }
 .integration h2 { max-width: 13ch; }
 .integration-layout { align-items: start; }
 .integration :focus-visible { outline-color: var(--mint); }
