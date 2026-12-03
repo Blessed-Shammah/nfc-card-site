@@ -14,9 +14,8 @@
   <link rel="preload" href="assets/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" href="assets/app-icon.png" type="image/png" sizes="256x256">
   <link rel="apple-touch-icon" href="assets/app-icon.png">
-  <link rel="stylesheet" href="site.css?v=scene-2">
+  <link rel="stylesheet" href="site.css?v=pinned-photos">
   <script src="site.js" defer></script>
-  <script src="motion.js?v=scene-3" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -43,10 +42,7 @@
             <a class="button" href="downloads/NFC-Card-1.1.apk" download>Download APK</a>
             <a class="text-link" href="#integrate">Explore integrations</a>
           </div>
-          <div class="hero-meta">
-            <p class="download-meta">Android 11+ <span>·</span> v1.1 <span>·</span> 78 KB</p>
-            <button class="motion-toggle" type="button" data-motion-toggle aria-label="Page motion" aria-pressed="false" hidden>Motion <span data-motion-label>off</span></button>
-          </div>
+          <p class="download-meta">Android 11+ <span>·</span> v1.1 <span>·</span> 78 KB</p>
         </div>
 
         <figure class="hero-preview">
@@ -74,8 +70,13 @@
       </dl>
     </section>
 
-    <section class="integration" id="integrate" aria-labelledby="integration-title">
-      <div class="wrap integration-layout">
+    <section class="integration scroll-scene" id="integrate" aria-labelledby="integration-title">
+      <div class="scene-background" aria-hidden="true">
+        <div class="scene-photo">
+          <img src="assets/nfc-asset-tag.webp" width="1600" height="1066" alt="" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div class="wrap integration-layout scene-content">
         <div>
           <h2 id="integration-title">Integrate your system with NFC.</h2>
           <p>Use a tag to point to an asset, inventory item, or work order in the system you already use.</p>
@@ -109,6 +110,7 @@
         <p>Install NFC Card directly on an Android 11+ device with an NFC reader.</p>
         <a class="button" href="downloads/NFC-Card-1.1.apk" download>Download APK</a>
       </div>
+      <img class="setup-photo" src="assets/nfc-setup.webp" width="1100" height="734" alt="" loading="lazy" decoding="async">
       <ol>
         <li><h3>Open the APK on the handheld</h3><p>If Android prompts you, allow your browser or file manager to install the app.</p></li>
         <li><h3>Turn on NFC</h3><p>Open Android settings and enable NFC if it’s off.</p></li>
