@@ -12,14 +12,17 @@
   <meta property="og:image" content="https://blessed-shammah.github.io/nfc-card-site/assets/nfc-workbench.webp">
   <title>NFC Card — Read, Write, and Integrate</title>
   <link rel="preload" href="assets/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="site.css">
+  <link rel="icon" href="assets/app-icon.png" type="image/png" sizes="256x256">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="site.css?v=scene-2">
   <script src="site.js" defer></script>
+  <script src="motion.js?v=scene-2" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i></span>NFC Card</a>
+      <a class="brand" href="#top"><img src="assets/app-icon.png" width="38" height="38" alt="">NFC Card</a>
       <nav aria-label="Main navigation">
         <a href="#integrate">Integration</a>
         <a href="#setup">Setup</a>
@@ -33,18 +36,22 @@
       <img class="hero-photo" src="assets/nfc-workbench.webp" width="1600" height="1066" fetchpriority="high" alt="">
       <div class="wrap hero-layout">
         <div class="hero-copy">
+          <div class="hero-brand"><img src="assets/app-icon.png" width="68" height="68" alt=""><strong>NFC Card</strong></div>
           <h1 id="hero-heading">Make a tap count.</h1>
           <p>Read and write NFC tags on your Honeywell EDA52. Inspect card IDs, verify writes, and keep a scan history offline.</p>
           <div class="hero-actions">
             <a class="button" href="downloads/NFC-Card-1.1.apk" download>Download APK</a>
             <a class="text-link" href="#integrate">Explore integrations</a>
           </div>
-          <p class="download-meta">Android 11+ <span>·</span> v1.1 <span>·</span> 78 KB</p>
+          <div class="hero-meta">
+            <p class="download-meta">Android 11+ <span>·</span> v1.1 <span>·</span> 78 KB</p>
+            <button class="motion-toggle" type="button" data-motion-toggle aria-label="Page motion" aria-pressed="false" hidden>Motion <span data-motion-label>off</span></button>
+          </div>
         </div>
 
         <figure class="hero-preview">
           <div class="scan-preview" aria-hidden="true">
-            <div class="scan-header"><strong>NFC Card</strong><span>NFC on</span></div>
+            <div class="scan-header"><strong><img src="assets/app-icon.png" width="26" height="26" alt="">NFC Card</strong><span>NFC on</span></div>
             <div class="scan-banner"><strong>Ready to scan</strong><span>Hold a tag against the back of the handheld.</span></div>
             <div class="scan-result">
               <span>Card identifier · UID</span>
@@ -112,7 +119,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer-row">
-      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i></span>NFC Card</a>
+      <a class="brand" href="#top"><img src="assets/app-icon.png" width="38" height="38" alt="">NFC Card</a>
       <a href="https://blessed-shammah.github.io/living-room-remote-site/">Living Room Remote</a>
       <a href="https://github.com/Blessed-Shammah/nfc-card-site">Site on GitHub</a>
     </div>
