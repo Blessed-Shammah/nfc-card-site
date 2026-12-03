@@ -2,7 +2,6 @@ const hero = document.querySelector('.hero');
 const toggle = hero.querySelector('[data-motion-toggle]');
 const label = toggle.querySelector('[data-motion-label]');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
 const compact = matchMedia('(max-width: 45rem)');
 const preferenceKey = `landing-motion:${location.pathname}`;
 
@@ -75,7 +74,7 @@ toggle.addEventListener('click', () => {
 });
 
 hero.addEventListener('pointermove', (event) => {
-  if (!enabled || !finePointer.matches || event.pointerType === 'touch') return;
+  if (!enabled || event.pointerType !== 'mouse') return;
   targetX = event.clientX / window.innerWidth * 2 - 1;
   targetY = event.clientY / window.innerHeight * 2 - 1;
   scheduleFrame();
